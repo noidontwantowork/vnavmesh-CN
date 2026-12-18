@@ -1,5 +1,5 @@
 > [!WARNING]
-> **本项目已停止维护并归档。**
+> **本项目原作者已停止维护并归档。此仓库的 `vnavmesh CN` 仅作为其他插件的依赖关系而使用。**
 >
 > 经过长期深度重写，本项目已正式脱离上游 fork 关系，作为全新独立导航引擎迁移至 **[AtmoOmen/Navex](https://github.com/AtmoOmen/Navex)**。
 >
