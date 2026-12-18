@@ -1,0 +1,24 @@
+[
+  {
+    "Author": "veyn, AtmoOmen",
+    "Name": "vnavmesh CN",
+    "Punchline": "行遍千里！",
+    "Description": "不仅会自动寻路，还能自动避障。",
+    "Tags": [
+      "navigation",
+      "navmesh"
+    ],
+    "InternalName": "vnavmesh",
+    "AssemblyVersion": "0.9.5.0",
+    "RepoUrl": "https://github.com/noidontwantowork/vnavmesh-CN",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "AcceptsFeedback": true,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": 1797574333,
+    "DownloadLinkInstall": "https://github.com/noidontwantowork/vnavmesh-CN/releases/download/v0.9.5.0/vnavmesh.zip",
+    "DownloadLinkUpdate": "https://github.com/noidontwantowork/vnavmesh-CN/releases/download/v0.9.5.0/vnavmesh.zip",
+    "DownloadLinkTesting": "https://github.com/noidontwantowork/vnavmesh-CN/releases/download/v0.9.5.0/vnavmesh.zip"
+  }
+]
